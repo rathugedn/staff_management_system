@@ -1,0 +1,1049 @@
+:root {
+    --navy: #14204d;
+    --navy-2: #1c2b63;
+    --blue: #3b5bdb;
+    --blue-light: #dbe4ff;
+    --blue-lighter: #eef2ff;
+    --green: #12b76a;
+    --green-bg: #e3f9ee;
+    --amber: #f5a623;
+    --amber-bg: #fdf1dc;
+    --red: #f0576a;
+    --red-bg: #fde8ec;
+    --ink: #1a1f36;
+    --muted: #6b7280;
+    --border: #e8eaf0;
+    --bg: #f5f6fa;
+    --card: #ffffff;
+    --radius: 16px;
+    --shadow: 0 1px 2px rgba(20, 25, 60, .04), 0 8px 24px rgba(20, 25, 60, .04);
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh !important;
+    height: auto !important;
+    display: block !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Base container reset */
+[id^="Employee_user_dashboard_"] {
+    min-height: 100vh !important;
+    height: auto !important;
+    box-sizing: border-box !important;
+}
+
+/* Prevent nested inner containers from duplicating margin or shrinking width */
+[id^="Employee_user_dashboard_"] .main,
+[id^="Employee_user_dashboard_"] .emp-main,
+[id^="Employee_user_dashboard_"] .main-wrapper,
+[id^="Employee_user_dashboard_"] .content-wrapper,
+[id^="Employee_user_dashboard_"] .content,
+[id^="Employee_user_dashboard_"] .app-layout,
+[id^="Employee_user_dashboard_"] .docs-container,
+[id^="Employee_user_dashboard_"] .docs-wrapper,
+[id^="Employee_user_dashboard_"] .settings-container,
+[id^="Employee_user_dashboard_"] .profile-wrapper,
+[id^="Employee_user_dashboard_"] .personal-details-wrapper {
+    margin-left: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* Topbar Header Bar Base */
+.topbar,
+header.topbar,
+[id^="Employee_user_dashboard_"] .topbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: #ffffff !important;
+    border-radius: 0 !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    box-shadow: 0 1px 3px rgba(20, 25, 60, .03) !important;
+    box-sizing: border-box !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 99 !important;
+}
+
+/* Desktop Layout (>= 901px) */
+@media (min-width: 901px) {
+    .employee-dashboard-content {
+        margin-left: 260px;
+        width: calc(100% - 260px);
+        max-width: calc(100% - 260px);
+        min-height: 100vh;
+        box-sizing: border-box;
+        transition: margin-left 0.3s ease, width 0.3s ease;
+    }
+
+    [id^="Employee_user_dashboard_"] {
+        margin-left: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        overflow-x: visible !important;
+    }
+
+    [id^="Employee_user_dashboard_"] .emp-notif-container,
+    [id^="Employee_user_dashboard_"] .emp-leave-container,
+    [id^="Employee_user_dashboard_"] .workplan-container,
+    [id^="Employee_user_dashboard_"] .job-info-container,
+    [id^="Employee_user_dashboard_"] .docs-container,
+    [id^="Employee_user_dashboard_"] .emp-pd-container,
+    [id^="Employee_user_dashboard_"] .emp-prof-container,
+    [id^="Employee_user_dashboard_"] .main {
+        overflow: visible !important;
+        overflow-x: visible !important;
+    }
+
+    .topbar,
+    header.topbar,
+    [id^="Employee_user_dashboard_"] .topbar {
+        height: 64px !important;
+        min-height: 64px !important;
+        max-height: 64px !important;
+        padding: 0 16px !important;
+        margin: 0 0 16px 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+/* Nav bar header elements */
+.topbar h2,
+.topbar .page-breadcrumb,
+.topbar .page-title,
+.topbar-left h2,
+.topbar-left .page-breadcrumb,
+.topbar-left .page-title,
+.page-breadcrumb,
+[id^="Employee_user_dashboard_"] .topbar h2 {
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    color: #14204d !important;
+    letter-spacing: -0.3px !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+    display: inline-block !important;
+}
+
+.page-title h1,
+.header-title h1,
+.content-header h1,
+.page-head h1,
+.header-row h1,
+[id^="Employee_user_dashboard_"] h1 {
+    font-size: 22px !important;
+    font-weight: 800 !important;
+    color: #14204d !important;
+    letter-spacing: -0.3px !important;
+    margin: 0 0 4px 0 !important;
+    line-height: 1.2 !important;
+}
+
+.page-title p,
+.header-title p,
+.content-header p,
+.page-head p,
+.header-row p,
+[id^="Employee_user_dashboard_"] .page-head p,
+[id^="Employee_user_dashboard_"] .header-title p,
+[id^="Employee_user_dashboard_"] .content-header p {
+    font-size: 13px !important;
+    color: #64748b !important;
+    margin: 0 !important;
+    font-weight: 500 !important;
+}
+
+.topbar-left {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.icon-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--blue-lighter);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.icon-btn:hover {
+    transform: translateY(-1px);
+}
+
+.icon-btn svg {
+    width: 18px;
+    height: 18px;
+    color: var(--navy);
+}
+
+.dot {
+    position: absolute;
+    top: 8px;
+    right: 9px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--red);
+    border: 2px solid var(--card);
+}
+
+.admin-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--blue-lighter);
+    padding: 4px 14px 4px 4px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.admin-pill:hover {
+    background: var(--blue-light);
+}
+
+.admin-pill .avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-pill span {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--navy);
+    max-width: 140px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* full screen */
+[id^="Employee_user_dashboard_"] .table-card,
+[id^="Employee_user_dashboard_"] .table-responsive,
+[id^="Employee_user_dashboard_"] .table-wrap,
+[id^="Employee_user_dashboard_"] .table-container,
+[id^="Employee_user_dashboard_"] .notifications-list,
+[id^="Employee_user_dashboard_"] .settings-card,
+[id^="Employee_user_dashboard_"] .card,
+[id^="Employee_user_dashboard_"] .stat-card,
+[id^="Employee_user_dashboard_"] .details-card,
+[id^="Employee_user_dashboard_"] .profile-hero-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    background: #ffffff !important;
+    border-radius: 14px !important;
+    border: 1px solid #e8eaf0 !important;
+    box-shadow: 0 2px 8px rgba(20, 25, 60, .04) !important;
+}
+
+[id^="Employee_user_dashboard_"] .banner {
+    padding: 18px 22px !important;
+    margin-bottom: 16px !important;
+    border-radius: 14px !important;
+}
+
+[id^="Employee_user_dashboard_"] .stat-card {
+    padding: 14px 16px !important;
+}
+
+[id^="Employee_user_dashboard_"] .card,
+[id^="Employee_user_dashboard_"] .settings-card {
+    padding: 16px 18px !important;
+}
+
+[id^="Employee_user_dashboard_"] .table-card,
+[id^="Employee_user_dashboard_"] .table-responsive,
+[id^="Employee_user_dashboard_"] .table-wrap,
+[id^="Employee_user_dashboard_"] .table-container {
+    padding: 0 !important;
+    overflow: hidden !important;
+}
+
+[id^="Employee_user_dashboard_"] .dept-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+    gap: 16px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+@media (min-width: 769px) {
+
+    /* Compact Table Width & Cell Padding for all pages */
+    [id^="Employee_user_dashboard_"] table {
+        width: 100% !important;
+        border-collapse: collapse !important;
+    }
+
+    [id^="Employee_user_dashboard_"] table th {
+        background: #fafbfd !important;
+        color: #6b7280 !important;
+        font-size: 12px !important;
+        text-transform: uppercase !important;
+        letter-spacing: .04em !important;
+        font-weight: 700 !important;
+        padding: 10px 14px !important;
+        border-bottom: 1px solid #e8eaf0 !important;
+        text-align: left !important;
+    }
+
+    [id^="Employee_user_dashboard_"] table td {
+        padding: 10px 14px !important;
+        border-bottom: 1px solid #e8eaf0 !important;
+        vertical-align: middle !important;
+        color: #3a3f55 !important;
+        font-size: 13.5px !important;
+    }
+}
+
+/* Mobile & Tablet View (<= 900px) */
+@media (max-width: 900px) {
+
+    [id^="Employee_user_dashboard_"],
+    [id^="Employee_user_dashboard_"].emp-main,
+    .emp-main,
+    .main,
+    .main-wrapper,
+    .content-wrapper {
+        margin-left: 0 !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+        padding: 0 12px 80px !important;
+        box-sizing: border-box !important;
+        overflow-x: hidden !important;
+    }
+
+    .menu-btn,
+    .toggle-menu {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 38px !important;
+        height: 38px !important;
+        min-width: 38px !important;
+        min-height: 38px !important;
+        border-radius: 10px !important;
+        background: #eef2ff !important;
+        border: 1px solid #e0edff !important;
+        cursor: pointer !important;
+        color: #14204d !important;
+        margin: 0 6px 0 0 !important;
+        padding: 0 !important;
+        align-self: center !important;
+        flex-shrink: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    .menu-btn svg,
+    .toggle-menu svg {
+        width: 20px !important;
+        height: 20px !important;
+        display: block !important;
+        margin: auto !important;
+    }
+
+    .topbar,
+    header.topbar,
+    [id^="Employee_user_dashboard_"] .topbar {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        padding: 0 12px !important;
+        margin: 0 0 16px 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 58px !important;
+        min-height: 58px !important;
+        max-height: 58px !important;
+        box-sizing: border-box !important;
+    }
+
+    .topbar-left {
+        display: flex !important;
+        align-items: center !important;
+        gap: 6px !important;
+    }
+
+    .topbar h2,
+    .topbar-left h2,
+    .page-title h1 {
+        font-size: 18px !important;
+    }
+
+    .admin-pill span,
+    .user-pill span {
+        display: none !important;
+    }
+
+    .admin-pill,
+    .user-pill {
+        padding: 4px !important;
+    }
+
+    .stats,
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+    }
+
+    .charts-row,
+    .bottom-row,
+    .dept-grid,
+    .grid-roles,
+    .docs-grid {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+
+    .table-wrap,
+    .table-card,
+    .table-responsive,
+    .table-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+    }
+
+    [id^="Employee_user_dashboard_"] table {
+        min-width: 550px !important;
+    }
+}
+
+@media (max-width: 900px) {
+    [id^="Employee_user_dashboard_"] {
+        padding: 0 12px 32px !important;
+        min-width: 0 !important;
+    }
+
+    [id^="Employee_user_dashboard_"] .content,
+    [id^="Employee_user_dashboard_"] .main,
+    [id^="Employee_user_dashboard_"] .emp-main,
+    [id^="Employee_user_dashboard_"] .main-wrapper,
+    [id^="Employee_user_dashboard_"] .content-wrapper,
+    [id^="Employee_user_dashboard_"] .dashboard-content {
+        min-width: 0 !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    [id^="Employee_user_dashboard_"] .content-header,
+    [id^="Employee_user_dashboard_"] .header-row,
+    [id^="Employee_user_dashboard_"] .page-header {
+        flex-wrap: wrap !important;
+        gap: 12px !important;
+    }
+
+    [id^="Employee_user_dashboard_"] .stats-grid,
+    [id^="Employee_user_dashboard_"] .stats,
+    [id^="Employee_user_dashboard_"] .charts-row,
+    [id^="Employee_user_dashboard_"] .bottom-row,
+    [id^="Employee_user_dashboard_"] .docs-grid {
+        min-width: 0 !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    [id^="Employee_user_dashboard_"] input:not([type="checkbox"]):not([type="radio"]),
+    [id^="Employee_user_dashboard_"] select,
+    [id^="Employee_user_dashboard_"] textarea {
+        max-width: 100% !important;
+    }
+
+    [id^="Employee_user_dashboard_"] .table-wrap,
+    [id^="Employee_user_dashboard_"] .table-card,
+    [id^="Employee_user_dashboard_"] .table-responsive,
+    [id^="Employee_user_dashboard_"] .table-container {
+        min-width: 0 !important;
+    }
+
+    [id^="Employee_user_dashboard_"] img,
+    [id^="Employee_user_dashboard_"] canvas,
+    [id^="Employee_user_dashboard_"] svg {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    [id^="Employee_user_dashboard_"] {
+        padding: 0 10px 28px !important;
+    }
+
+    [id^="Employee_user_dashboard_"] .stats-grid,
+    [id^="Employee_user_dashboard_"] .stats,
+    [id^="Employee_user_dashboard_"] .charts-row,
+    [id^="Employee_user_dashboard_"] .bottom-row,
+    [id^="Employee_user_dashboard_"] .docs-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    [id^="Employee_user_dashboard_"] .topbar-right {
+        gap: 6px !important;
+    }
+}
+
+:is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar.topbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* Keep the employee sidebar offset and dashboard header consistent on every page. */
+body :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    gap: 8px !important;
+    height: 64px !important;
+    min-height: 64px !important;
+    max-height: 64px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 16px !important;
+    padding: 0 16px !important;
+    background: #ffffff !important;
+    border: 0 !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    border-radius: 0 !important;
+    box-shadow: 0 1px 3px rgba(20, 25, 60, .03) !important;
+    box-sizing: border-box !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 99 !important;
+}
+
+body :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .menu-btn,
+body :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .toggle-menu {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    margin: 0 6px 0 0 !important;
+    padding: 0 !important;
+    border: 1px solid #e0edff !important;
+    border-radius: 10px !important;
+    background: #eef2ff !important;
+    color: #14204d !important;
+    cursor: pointer !important;
+    flex-shrink: 0 !important;
+    box-sizing: border-box !important;
+}
+
+body :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar h2 {
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    color: #14204d !important;
+    letter-spacing: -0.3px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+}
+
+@media (min-width: 901px) {
+    body.employee-sidebar-hidden :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) {
+        margin-left: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    body.employee-sidebar-hidden .employee-dashboard-content {
+        margin-left: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    body.employee-sidebar-hidden .admin-sidebar {
+        transform: translateX(-100%);
+    }
+}
+
+@media (max-width: 900px) {
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar {
+        height: 58px !important;
+        min-height: 58px !important;
+        max-height: 58px !important;
+        padding: 0 12px !important;
+    }
+}
+
+@media (min-width: 901px) {
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) {
+        margin-left: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar {
+        height: 64px !important;
+        min-height: 64px !important;
+        max-height: 64px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 0 16px !important;
+        padding: 0 16px !important;
+        box-sizing: border-box !important;
+    }
+}
+
+@media (max-width: 900px) {
+    .employee-dashboard-content {
+        margin-left: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) {
+        margin-left: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar {
+        height: 58px !important;
+        min-height: 58px !important;
+        max-height: 58px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 0 16px !important;
+        padding: 0 12px !important;
+        box-sizing: border-box !important;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar {
+        width: calc(100% + 24px) !important;
+        max-width: none !important;
+        margin-left: -12px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar {
+        width: calc(100% + 20px) !important;
+        max-width: none !important;
+        margin-left: -10px !important;
+    }
+
+    body #Employee_user_dashboard_02_my_profile > .emp-prof-container > .topbar,
+    body #Employee_user_dashboard_03_personal_details > .emp-pd-container > .topbar,
+    body #Employee_user_dashboard_04_documents > .docs-container > .topbar {
+        width: calc(100% + 40px) !important;
+        margin-left: -20px !important;
+    }
+}
+
+@media (max-width: 900px) {
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        margin-left: calc(50% - 50vw) !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ),
+    body :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) :is(.main, .emp-main, .main-wrapper, .content-wrapper, .emp-prof-container, .emp-pd-container, .docs-container) {
+        overflow: visible !important;
+    }
+}
+
+@media (max-width: 600px) {
+    body .employee-dashboard-content #Employee_user_dashboard_02_my_profile > .emp-prof-container > .topbar,
+    body .employee-dashboard-content #Employee_user_dashboard_03_personal_details > .emp-pd-container > .topbar,
+    body .employee-dashboard-content #Employee_user_dashboard_04_documents > .docs-container > .topbar {
+        width: calc(100% + 40px) !important;
+        max-width: none !important;
+        margin-left: -20px !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+}
+
+@media (max-width: 900px) {
+    body .employee-dashboard-content :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        margin-left: calc(50% - 50vw) !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    body .employee-dashboard-content #Employee_user_dashboard_02_my_profile > .emp-prof-container > .topbar,
+    body .employee-dashboard-content #Employee_user_dashboard_03_personal_details > .emp-pd-container > .topbar,
+    body .employee-dashboard-content #Employee_user_dashboard_04_documents > .docs-container > .topbar {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        margin-left: calc(50% - 50vw) !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+}
+
+body .employee-dashboard-content :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar-left {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
+
+body .employee-dashboard-content :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar-right {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex: 0 0 auto !important;
+}
+
+body .employee-dashboard-content :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar :is(.menu-btn, .toggle-menu) {
+    margin: 0 !important;
+    flex: 0 0 38px !important;
+}
+
+body .employee-dashboard-content :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar :is(.icon-btn, .admin-pill, .emp-pill, .profile-pill) {
+    height: 38px !important;
+    min-height: 38px !important;
+    max-height: 38px !important;
+    box-sizing: border-box !important;
+    flex-shrink: 0 !important;
+}
+
+body .employee-dashboard-content :is(
+    #Employee_user_dashboard_01,
+    #Employee_user_dashboard_02_my_profile,
+    #Employee_user_dashboard_03_personal_details,
+    #Employee_user_dashboard_04_documents,
+    #Employee_user_dashboard_05_bank_details,
+    #Employee_user_dashboard_06_job_information,
+    #Employee_user_dashboard_07_daily_work_plan,
+    #Employee_user_dashboard_08_leave_request,
+    #Employee_user_dashboard_09_notifications,
+    #Employee_user_dashboard_10_settings
+) .topbar :is(.admin-pill, .emp-pill, .profile-pill) .avatar {
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+    min-height: 28px !important;
+    flex: 0 0 28px !important;
+}
+
+@media (max-width: 900px) {
+    body .employee-dashboard-content :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar :is(.admin-pill, .emp-pill, .profile-pill) {
+        width: 38px !important;
+        min-width: 38px !important;
+        max-width: 38px !important;
+        justify-content: center !important;
+        padding: 4px !important;
+    }
+
+    body .employee-dashboard-content :is(
+        #Employee_user_dashboard_01,
+        #Employee_user_dashboard_02_my_profile,
+        #Employee_user_dashboard_03_personal_details,
+        #Employee_user_dashboard_04_documents,
+        #Employee_user_dashboard_05_bank_details,
+        #Employee_user_dashboard_06_job_information,
+        #Employee_user_dashboard_07_daily_work_plan,
+        #Employee_user_dashboard_08_leave_request,
+        #Employee_user_dashboard_09_notifications,
+        #Employee_user_dashboard_10_settings
+    ) .topbar :is(.admin-pill, .emp-pill, .profile-pill) > span {
+        display: none !important;
+    }
+}
